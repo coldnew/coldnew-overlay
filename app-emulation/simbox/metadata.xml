@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+  <maintainer type="person">
+    <email>coldnew.tw@gmail.com</email>
+    <name>Yen-Chin, Lee</name>
+  </maintainer>
+  <upstream>
+    <remote-id type="github">anshpay/simbox</remote-id>
+  </upstream>
+  <longdescription>
+    simbox is an open-source Linux CLI that orchestrates Apple simulator and
+    macOS VM workflows (via external backends such as x86sim and reims/QEMU/KVM),
+    including developer tooling around iOS/iPadOS/watchOS/tvOS simulators and
+    macOS guests on Linux hosts.
+  </longdescription>
+</pkgmetadata>
